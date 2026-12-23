@@ -14,3 +14,5 @@ wheels/
 
 # requirements-dev
 requirements-dev.lock
+# Rust
+/target

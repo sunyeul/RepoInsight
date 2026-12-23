@@ -1,0 +1,15 @@
+[package]
+name = "repoinsight"
+version = "0.2.0"
+edition = "2024"
+description = "Show the structure of a Python codebase"
+repository = "https://github.com/sunyeul/RepoInsight"
+readme = "README.md"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+ignore = "0.4.35"
+tree-sitter = "0.27.3"
+tree-sitter-python = "0.25.0"

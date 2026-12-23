@@ -40,6 +40,26 @@ python main.py <repository-url>
 
 Replace `<repository-url>` with the URL of the Git repository you want to analyze. The generated `README.md` file will be saved in the current working directory.
 
+## 🦀 Rust CLI (in progress)
+
+RepoInsight and [PyStructAnalyzer](https://github.com/sunyeul/PyStructAnalyzer) are being merged into one Rust command-line tool. The first command, `tree`, shows the functions, classes and methods in a Python codebase. It needs neither Python nor an API key.
+
+```bash
+cargo run -- tree path/to/project --ignore tests
+```
+
+```text
+app.py
+    Function: main()
+pkg/
+    models.py
+        Class: User
+            Method: greet()
+        Function: load_users()
+```
+
+It skips hidden files, `__pycache__` and anything in `.gitignore`. Definitions nested inside functions, other classes or blocks such as `if` are not listed.
+
 ## 🗂️ Project Structure
 
 ```bash
